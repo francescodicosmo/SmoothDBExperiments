@@ -1,0 +1,10 @@
+name = "SmoothDB"
+version = "0.1.0"
+defaultTargets = ["smoothdb"]
+
+[[lean_lib]]
+name = "SmoothDB"
+
+[[lean_exe]]
+name = "smoothdb"
+root = "Main"
