@@ -1,0 +1,5 @@
+-- Usage: smoothDB options
+-- options:
+-- --db: the path to the db .lp
+-- --query: the path the the query .lp
+-- --maxDepth: a number, if more than the number n of constants in the DB, it is capped to n.
